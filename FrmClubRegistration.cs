@@ -13,7 +13,7 @@ namespace _07LaboratoryExercise
     public partial class FrmClubRegistration : Form
     {
 
-        // adds #9 
+      
         private ClubRegistrationQuery clubRegistrationQuery = new ClubRegistrationQuery();
         private static int ID, Age, count;
         private string FirstName, MiddleName, LastName, Gender, Program;
@@ -31,18 +31,18 @@ namespace _07LaboratoryExercise
 
         private void FrmClubRegistration_Load(object sender, EventArgs e)
         {
-            // add #11
+            
             RefreshListOfClubMembers();
         }
 
-        // add #10
+     
         public void RefreshListOfClubMembers()
         {
 
-            // add #10 a. 
+          
             clubRegistrationQuery.DisplayList();
 
-            // add #10 b.
+            
             dgvClubMembers.DataSource = clubRegistrationQuery.bindingSource;
 
         }
@@ -74,11 +74,11 @@ namespace _07LaboratoryExercise
             clubRegistrationQuery.RegisterStudent(ID, StudentID, FirstName, MiddleName, LastName, Age, Gender, Program);
             RegistrationID();
 
-            // adds #14
+            
 
         }
 
-
+        
         private void label6_Click(object sender, EventArgs e)
         {
 
