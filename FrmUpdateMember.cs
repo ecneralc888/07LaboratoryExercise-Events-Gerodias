@@ -21,7 +21,7 @@ namespace _07LaboratoryExercise
             clubRegistrationQuery.IdSelect(cbStudentID);
             
         }
-        s
+     
         private void FrmUpdateMember_Load(object sender, EventArgs e)
         {
             clubRegistrationQuery.IdSelect(cbStudentID);

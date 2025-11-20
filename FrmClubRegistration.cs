@@ -47,7 +47,6 @@ namespace _07LaboratoryExercise
 
         }
 
-        // adds #12 
         public int RegistrationID()
         {
             count++;
@@ -56,7 +55,6 @@ namespace _07LaboratoryExercise
 
         private void btnRegister_Click(object sender, EventArgs e)
         {
-            // adds #13
             ID = RegistrationID();
 
             StudentID = Convert.ToInt32(txtStudentID.Text);
